@@ -576,11 +576,14 @@ function WeddingInvitation() {
                   marginTop: "10px",
                 }}>
                   <span style={{ color: "#666" }}>Nhà gái:</span>
-                  <div>
+                  {/* <div>
                       <span style={{ fontWeight: "600", color: "color: #194f1b;" }}>17h30 29.11.2025</span><br/>
                       <span style={{ fontWeight: "600",fontSize: "14px", color: "color: #194f1b;" }}>(Tức ngày 10 tháng 10 năm Ất Tỵ)</span><br/>
+                  </div> */}
+                  <div>
+                      <span style={{ fontWeight: "600", color: "color: #194f1b;" }}>8h30 30.11.2025</span><br/>
+                      <span style={{ fontWeight: "600",fontSize: "14px", color: "color: #194f1b;" }}>(Tức ngày 11 tháng 10 năm Ất Tỵ)</span><br/>
                   </div>
-                  
                 </div>
               </div>
 
